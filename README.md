@@ -12,7 +12,7 @@
 ![](https://streak-stats.demolab.com/?user=ayushkumar1420&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ayushkumar1420&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-### ✍️ Random Dev Quote
+
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
