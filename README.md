@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 Hi there,👋 I'm Ayush Kumar
 💻 I’m currently working on Full Stack Web Development projects using React.js, Node.js, Express.js, MongoDB, Socket.IO, and Tailwind CSS.<br>👯 I’m looking to collaborate on Full Stack Development projects, internships, and entry-level software engineering opportunities.<br>🤝 I’m looking for help with System Design, scalable backend development, and writing production-ready code.<br>🌱 I’m currently learning Data Structures & Algorithms, TypeScript, AWS, and Software Architecture.<br>💬 Ask me about JavaScript, React.js, Node.js, Express.js, MongoDB, REST APIs, JWT Authentication, Socket.IO, and MERN Stack Development.<br>⚡ Fun fact: I love building projects from scratch and learning how real-world applications work behind the scenes.<br>
 
 
